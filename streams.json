@@ -1,0 +1,17 @@
+{
+  "streams": [
+    {
+      "name": "Example",
+      "url": "http://shoutcast2.radio24.it:8000"
+    }
+  ],
+  "mysql": {
+    "host": "127.0.0.1",
+    "user": "root",
+    "password": "",
+    "database": "transcripts",
+    "port": 3306
+  },
+  "device": "cpu",
+  "whisper_model": "small"
+}
